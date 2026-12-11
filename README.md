@@ -1,5 +1,5 @@
 # Project 5 — Spam / Phishing Email Detection with Transformers
-**Team 5** | Natural Language Processing & Applied Deep Learning
+**Team 24** | Natural Language Processing & Applied Deep Learning
 
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/nhatthanh123456/Spam-Phishing-Email-Detection-with-Transformers)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-green.svg)](https://www.python.org/)
@@ -27,7 +27,7 @@ An end-to-end Machine Learning and Natural Language Processing project designed 
 ## 1. Project Overview & Deliverables
 
 - **Course Project**: Project 5 — Spam / Phishing Email Detection with Transformers
-- **Team**: Team 5 (2 students)
+- **Team**: Team 24 (2 students)
 - **GitHub Repository**: [https://github.com/nhatthanh123456/Spam-Phishing-Email-Detection-with-Transformers](https://github.com/nhatthanh123456/Spam-Phishing-Email-Detection-with-Transformers)
 - **Submission Artifacts**:
   1. Complete Source Code ZIP archive (`Spam-Phishing-Email-Detection-with-Transformers_source_code.zip`).
